@@ -1,66 +1,144 @@
-# Hi there, I'm Soumya Patanaik 👋
+# 👋 Hi, I'm Soumya Patanaik
 
-### Python Developer | Full Stack Developer | Cloud & DevOps Enthusiast
+### 💻 Python Developer | Full Stack Developer | Cloud & DevOps Enthusiast
 
-I'm a Computer Science Engineering student passionate about building practical software solutions and learning new technologies.
-
-- 🎓 B.Tech in Computer Science & Engineering — IIST, 2027
-- 💻 Python Developer Intern at Brain Inventory
-- 🌱 Currently learning FastAPI, React.js, Docker and backend development
-- 🚀 Interested in Python, Full Stack Development and Cloud Technologies
-- 📍 Indore, India
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SOUMYA-PATANAIK&label=Profile%20Views&color=0e9f6e&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
 
-## 🛠️ Technical Skills
+## 💫 About Me
 
-**Languages:** Python, Java, C++, JavaScript, TypeScript
+🚀 Computer Science Engineering student passionate about software development and building real-world applications.
 
-**Frontend:** React.js, HTML5, CSS3
+💻 Currently working as a Python Developer Intern at Brain Inventory.
 
-**Backend:** FastAPI, Flask, REST APIs, SQLAlchemy
+⚡ Building backend applications using Python, FastAPI and Flask.
 
-**Database:** PostgreSQL, MySQL
+🌐 Exploring frontend development with React.js and TypeScript.
 
-**Tools & Technologies:** Git, GitHub, Docker, Postman, AWS
+🗄️ Working with PostgreSQL, MySQL and SQLAlchemy.
 
-**Libraries:** NumPy, Pandas, OpenCV
+🐳 Learning Docker and exploring cloud technologies with AWS.
+
+🧩 Practicing Data Structures and Algorithms using C++.
+
+🌱 Always learning, experimenting and improving my development skills.
 
 ---
 
-## 🚀 My Projects
+## 💻 Tech Arsenal
 
-| Project | Description |
-|---|---|
-| [NEXUS ERP](https://github.com/SOUMYA-PATANAIK/NEXUS-ERP) | Enterprise Resource Planning Management System |
-| [Account Management System](https://github.com/SOUMYA-PATANAIK/Account-Management-System) | Banking and Account Management Application |
-| DealPulse | Project |
-| SentinelX | Project |
-| Rapid Reach | Project |
-| Blood Donation | Project |
-| Air Drawing | Project |
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts" />
+</p>
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,vite" />
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
+
+**DevOps & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,aws,git,github,postman,vscode,linux" />
+</p>
+
+**Libraries & Others:** SQLAlchemy, NumPy, Pandas, OpenCV, REST APIs.
+
+---
+
+## 🚀 Featured Projects
+
+### 🏢 NEXUS ERP — Enterprise Resource Planning System
+
+A modular ERP management application designed to centralize business operations, including employee management, inventory, products, customers, suppliers, purchases, sales and reports.
+
+**Tech Stack:** React, TypeScript, FastAPI, Python, PostgreSQL, SQLAlchemy
+
+🔗 [View Repository](https://github.com/SOUMYA-PATANAIK/NEXUS-ERP)
+
+### 🏦 Account Management System
+
+A banking and account management application featuring authentication, role-based access, account management, balances and transaction operations.
+
+**Tech Stack:** Python, FastAPI, PostgreSQL, React, Docker
+
+🔗 [View Repository](https://github.com/SOUMYA-PATANAIK/Account-Management-System)
+
+### 💡 Other Projects
+
+- **DealPulse**
+- **SentinelX**
+- **Rapid Reach**
+- **Blood Donation System**
+- **Air Drawing**
 
 ---
 
 ## 🏆 Certifications
 
-- AWS Academy Cloud Foundations
-- IBM SkillsBuild — AI Fundamentals
-- NPTEL — Programming in Java (Elite)
-- Cisco — Introduction to Cybersecurity
+- ☁️ AWS Academy — Cloud Foundations
+- 🤖 IBM SkillsBuild — AI Fundamentals
+- ☕ NPTEL — Programming in Java (Elite)
+- 🔐 Cisco — Introduction to Cybersecurity
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SOUMYA-PATANAIK&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SOUMYA-PATANAIK&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SOUMYA-PATANAIK&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SOUMYA-PATANAIK&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SOUMYA-PATANAIK&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
-## 🤝 Connect With Me
+## 🧠 Currently Exploring
 
-- GitHub: [@SOUMYA-PATANAIK](https://github.com/SOUMYA-PATANAIK)
+- ⚡ Advanced Python and FastAPI
+- 🌐 Full Stack Application Development
+- 🐳 Docker and Containerization
+- ☁️ AWS Cloud Technologies
+- 🗄️ Database Design and Optimization
+- 🧩 Data Structures and Algorithms
 
-**Always learning, building and improving.** 🚀
+---
+
+## 🔄 Development Workflow
+
+<p align="center">
+  💡 Idea → 🎨 Design → 💻 Develop → 🧪 Test → 🚀 Deploy → 🔁 Improve
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+<p>
+  <a href="https://github.com/SOUMYA-PATANAIK">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+⭐ **Build. Learn. Improve. Repeat.** 🚀
